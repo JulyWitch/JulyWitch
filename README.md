@@ -72,5 +72,5 @@ I'm happy to talk about mobile, backend, IoT and distributed systems.
 ----
 ### 📊 Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=JulyWitch&theme=github_dark&show_icons=true&count_private=true) ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JulyWitch&layout=compact&exclude_repo=fast_bmi,vira_design_pwa)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JulyWitch&theme=github_dark) ![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JulyWitch&theme=github_dark)
 [![Stack Overflow profile](https://github-readme-stackoverflow.vercel.app/?userID=13547175&layout=compact&theme=dark)](https://stackoverflow.com/users/13547175/sajad-abdollahi)
